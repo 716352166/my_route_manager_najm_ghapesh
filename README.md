@@ -1,3 +1,5 @@
+مشروع الطالب/نجم الدين هادي غابش 
+يتم التنقل بين الواجهات باستخدام routingمخصص باسم najm
 # my_route_manager_najm_ghapesh
 
 A new Flutter project.
